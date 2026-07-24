@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assess a password locally using transparent, educational heuristics."""
+"""Check password strength with simple local rules."""
 
 from __future__ import annotations
 

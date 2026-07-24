@@ -1,6 +1,6 @@
 # Password Health
 
-`password-health` is a local-only password-strength checker built for security-awareness demonstrations. It reports length, character diversity, common-pattern warnings, and a simple estimated search-space score.
+`password-health` checks a password using length, character types, common patterns, and a simple estimated search-space score.
 
 ## Use
 
@@ -11,9 +11,9 @@ python -m unittest discover -s tests -v
 
 The password is requested through a hidden terminal prompt and is never written to disk or sent over the network.
 
-## Important limitation
+## Notes
 
-This is an educational heuristic, not a replacement for a breach-password service, a password manager, MFA, or an organization-wide password policy. Do not use it to validate production passwords in shared environments.
+The result is only a quick estimate. It does not replace a password manager, MFA, a breach-password check, or an organization's password policy. Avoid entering real passwords on shared computers.
 
 ## License
 
